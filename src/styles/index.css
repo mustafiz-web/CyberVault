@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@import "./themes.css";
+
+body {
+  background-color: var(--bg);
+  color: var(--t1);
+  font-family: var(--font-body);
+  margin: 0;
+  min-height: 100vh;
+  transition: var(--theme-transition);
+  overflow-x: hidden;
+}
+
+/* Liquid Glass Surfaces */
+.glass-panel {
+  background: var(--glass);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid var(--b2);
+  box-shadow: var(--shadow-md), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%), var(--surface);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--b2);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.glass-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--b3);
+  box-shadow: var(--shadow-lg), 0 0 28px rgba(124, 58, 237, 0.14);
+}
+
+input, select, textarea {
+  transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+input:focus, select:focus, textarea:focus {
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+[data-theme="light"] .glass-card {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.92) 0%, rgba(248, 245, 255, 0.85) 100%);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.ambient-mesh {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 65% 50% at 15% 15%, rgba(124, 58, 237, 0.16) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 45% at 85% 80%, rgba(6, 182, 212, 0.13) 0%, transparent 55%),
+    radial-gradient(ellipse 45% 40% at 80% 15%, rgba(16, 185, 129, 0.08) 0%, transparent 50%);
+}

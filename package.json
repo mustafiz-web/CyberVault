@@ -1,0 +1,48 @@
+{
+  "name": "cybervault",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mustafiz-web/CyberVault.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mustafiz-web/CyberVault/issues"
+  },
+  "homepage": "https://github.com/mustafiz-web/CyberVault#readme",
+  "dependencies": {
+    "crypto-js": "^4.2.0",
+    "firebase": "^13.5.1",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/crypto-js": "^4.2.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6"
+  }
+}
